@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RPG³ · Animus: Browser Playtest Brief (Table v4)</title>
+  <meta
+    name="description"
+    content="Short tester brief for the RPG³ browser playtest: Create or Join a table by Table ID, play a 5x5x5 Cube character from East-Gate Bazaar, and send Cool & Fun feedback."
+  />
+  <meta property="og:title" content="RPG³ · Animus: Browser Playtest Brief (Table v4)" />
+  <meta
+    property="og:description"
+    content="Open the live table, create or join by Table ID, remember one human seat runs Opposition, and export your Cool & Fun report."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://anima7ed.github.io/rpg-cubed-playtest/M5_TESTER_BRIEF.html" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f6f3ec' stroke='%23b68235' stroke-width='2'/%3E%3Crect x='6' y='6' width='8' height='8' fill='%2357754c'/%3E%3Crect x='18' y='6' width='8' height='8' fill='%237a5a3a'/%3E%3Crect x='6' y='18' width='8' height='8' fill='%233f7d7a'/%3E%3Crect x='18' y='18' width='8' height='8' fill='%23453a6e'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --paper: #f6f3ec;
+      --paper-card: #efeae0;
+      --ink: #2a241d;
+      --ink-muted: #5a5248;
+      --rule: #c8beac;
+      --gold: #b68235;
+      --accent: #3f7d7a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Lora', Georgia, serif;
+      font-size: 16px;
+      line-height: 1.62;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 14px;
+    }
+    .nav a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    .nav a:hover { border-bottom-color: var(--gold); }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    h1, h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    h1 { font-size: 2.15rem; line-height: 1.15; }
+    h2 {
+      font-size: 1.45rem;
+      margin-top: 26px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: var(--paper-card);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--gold);
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule);
+      font-size: 14px;
+    }
+    .btn-launch {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--paper);
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 3px;
+      font-weight: 500;
+    }
+    .btn-launch:hover { background: var(--accent); }
+    .actions a:not(.btn-launch) { color: var(--ink-muted); }
+    .tnum { font-variant-numeric: tabular-nums; }
+    @media print {
+      body { background: #f6f3ec; }
+      .nav, .actions { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav" aria-label="Playtest Navigation">
+      <a href="./">Play Table Sim</a>
+      <a href="./codex/">180-Species Atlas</a>
+      <a href="./join/">Contact &amp; Discord</a>
+    </nav>
+
+    <div class="kicker">Open Playtest Brief · Table v4</div>
+    <h1>RPG³ · Animus: Browser Playtest Brief</h1>
+    <p>
+      Welcome to the zero-download browser playtest for <strong>RPG³</strong>, a tabletop RPG built
+      around a five-layer <span class="tnum">5x5</span> Cube where your placed tiles are both your
+      stats and your life. Open the live table on desktop or wide tablet
+      (<span class="tnum">&gt;= 900</span> px wide recommended).
+    </p>
+
+    <h2>1. Starting a Table (<span class="tnum">2</span> Minutes)</h2>
+    <ul>
+      <li>
+        <strong>Multiplayer or Solo:</strong> Click <strong>Create Table</strong> and set a custom
+        <strong>Table ID</strong> to share with friends, enter a host's ID under
+        <strong>Join Table</strong>, or click <strong>Play Solo / Local Table</strong>.
+      </li>
+      <li>
+        <strong>Seat Your Character:</strong> Choose a seat in <strong>Select Seat</strong>, then
+        pick <strong>Template or Build Your Own</strong> across four Peoples (Daedalan, Petranite,
+        Floranite, Phoenite) and five Sanctuary Prime Starters.
+      </li>
+      <li>
+        <strong>Step Out From Town:</strong> Your party boots at <strong>East-Gate Bazaar</strong>.
+        Pack gear, then click <strong>Deploy First Contract: Dawn Creek</strong> for Session
+        <span class="tnum">1</span> (Red Band, ~<span class="tnum">90</span> min). Want mid-tier
+        action right away? Click <strong>1-Click Session 3: Orange Party</strong> on the welcome
+        card.
+      </li>
+    </ul>
+
+    <div class="callout">
+      <strong>Human Game Master Required:</strong> One human seat acts as Game Master and drives
+      wild Sprites from <strong>GM screen -&gt; Opposition</strong>. No automated enemy AI runs
+      the table.
+    </div>
+
+    <h2>2. How Rolls, Damage, and Crystals Work</h2>
+    <ul>
+      <li>
+        <strong>The Slider Roll:</strong> Roll <span class="tnum">4</span> Attribute dice (or
+        <span class="tnum">5</span> after Awakening). Set the Slider bar between Cost and Effect:
+        dice at or below the Slider count toward Cost, and dice at or above count toward Effect.
+        Clear both to fire the action's full printed effect.
+      </li>
+      <li>
+        <strong>Partial Hits (Opposed Rolls Only):</strong> Against an active enemy or contested
+        check (no air swings against uncontested air), clearing <strong>Cost only</strong> grants
+        <strong>+1 Aim</strong> on your next roll; clearing <strong>Effect only</strong> grants
+        <strong>+1 Power</strong> on your next successful damage roll.
+      </li>
+      <li>
+        <strong>Raw Health First:</strong> Incoming damage flips <strong>raw, un-plated Health
+        tiles first</strong> before touching covered Equipment or Skill tiles.
+      </li>
+      <li>
+        <strong>Crystal Overdrive:</strong> Your Cut Crystal lens tunes one of seven Arcane Schools
+        with zero routine crystal burn. Flipping a Cut Crystal <strong>Full -&gt; Empty</strong>
+        for an item-level <strong>+1 flip Overdrive</strong> at Red requires the two-handed
+        <strong>Conduit Staff</strong>.
+      </li>
+    </ul>
+
+    <h2>3. When You Finish (<span class="tnum">2</span> Minutes)</h2>
+    <p>
+      Open the <strong>Log</strong> tab, click <strong>Flag a playtest note</strong>, rate
+      <strong>Cool</strong> and <strong>Fun</strong> from <span class="tnum">1</span> to
+      <span class="tnum">10</span>, add two honest friction or highlight notes, and click
+      <strong>Export report</strong> (JSON) to share with Markus
+      (<code>markus.j.brannon@gmail.com</code>).
+    </p>
+
+    <div class="actions">
+      <a class="btn-launch" href="./">Open Play Table Sim</a>
+      <a href="./M5_TESTER_BRIEF.md">Plain Markdown (.md)</a>
+    </div>
+  </main>
+</body>
+</html>
